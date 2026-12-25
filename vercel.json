@@ -3,7 +3,7 @@
   "services": {
     "backend": {
       "root": "backend",
-      "framework": "express",
+      "runtime": "node",
       "entrypoint": "src/server.js"
     },
     "frontend": {
